@@ -1,0 +1,8 @@
+# Skip the cache
+__pychache__
+
+# Don't include virtual environment
+.venv
+
+# Skip UV lock file
+uv.lock
